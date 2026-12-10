@@ -416,3 +416,122 @@ a {
   padding: 35px !important;
   color: #929dad !important;
 }
+
+/* MY LEAVE APPLICATIONS */
+
+.apply-btn {
+  background: #243b64;
+  color: white;
+  padding: 11px 17px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: 0.2s ease;
+  border: none;
+}
+
+.apply-btn:hover {
+  background: #345582;
+}
+
+.reason-cell {
+  min-width: 150px;
+  max-width: 230px;
+  overflow-wrap: anywhere;
+}
+
+.remarks-cell {
+  min-width: 150px;
+  max-width: 220px;
+  overflow-wrap: anywhere;
+}
+
+.no-remarks {
+  color: #a0a9b6;
+  font-style: italic;
+  font-size: 12px;
+}
+
+.action-cell {
+  white-space: nowrap;
+}
+
+.action-buttons {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.edit-btn,
+.delete-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 7px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.edit-btn {
+  background: #eaf1fb;
+  color: #315c91;
+  border: 1px solid #d9e5f5;
+}
+
+.edit-btn:hover {
+  background: #dce8f8;
+}
+
+.delete-btn {
+  background: #fff0f0;
+  color: #c54a4a;
+  border: 1px solid #f5dada;
+}
+
+.delete-btn:hover {
+  background: #fce0e0;
+}
+
+.action-unavailable {
+  color: #aab3c0;
+  font-size: 16px;
+}
+
+@media (max-width: 480px) {
+  .section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+/* FLASH MESSAGES */
+.flash-message {
+  padding: 13px 17px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.flash-message.success {
+  background: #e8f6ed;
+  color: #247343;
+  border: 1px solid #ccebd6;
+}
+
+.flash-message.danger,
+.flash-message.error {
+  background: #fdecec;
+  color: #b33c3c;
+  border: 1px solid #f4d0d0;
+}
+
+/* FOOTER */
+.dashboard-footer {
+  text-align: center;
+  padding: 25px 10px 10px;
+  color: #9aa5b4;
+  font-size: 11px;
+}
